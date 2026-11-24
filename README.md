@@ -2,14 +2,16 @@
 ```
 mkdir git_kadai1                     # 課題用のフォルダを作る
 git init                             # フォルダをGitで管理できるようにする
-git add .                            # 変更をコミット対象に入れる（ファイル名指定でも可）
+git add .                            # 変更をコミット対象に入れる
 git commit -m "メッセージ"            # 変更を記録する
-git switch -c feature/○○             # ブランチを作って移動する（header・footer・colorの3本で使用）
+git switch -c feature/○○             # ブランチを作って移動する
 git switch main                      # mainブランチに戻る
-git merge feature/○○                 # ブランチの変更をmainに取り込む（colorのときにコンフリクト発生→手で直して解消）
-git tag -a v1.0 -m "最初の完成版"     # 完成版にv1.0の目印を付ける
+git merge feature/○○                 # ブランチの変更をmainに取り込む
 history                              # 今までに打ったコマンドの履歴を表示する
 git log --oneline --graph --all      # コミット履歴をグラフで表示する
+git tag -a v1.0 -m "最初の完成版"     # 完成版にv1.0の目印を付ける
+git tag                              # 付けたタグの一覧を表示する
+git show v1.0                        # v1.0タグの内容を表示する
 ```
 
 ## 学んだこと
